@@ -314,3 +314,24 @@ body.is-ready .hero__status{display:none}
 body.is-ready .hero__status{display:none!important}
 @media (max-width:780px){.hero{padding-top:104px!important}#menu-grid{scroll-margin-top:96px}}
 body:not(.is-ready) .hero__status{display:block!important;text-align:center;letter-spacing:.2em;font-size:11px;opacity:.8}
+/* breathing room pass */
+.hero{min-height:80vh}
+.hero__copy h1{margin-top:12px;line-height:1.08}
+.hero__lede{margin-top:20px;line-height:1.8;max-width:34ch}
+.hero__actions{margin-top:28px;gap:14px}
+.hero__copy .eyebrow{margin-bottom:6px}
+.menu__sec{margin-bottom:72px!important}
+.menu__sec-head{margin-bottom:26px!important}
+.menu__grid{gap:30px!important}
+.card__body{padding:18px 18px 20px!important}
+.card__name{margin:0 0 8px!important}
+.card__desc{margin:0 0 14px!important;line-height:1.6!important}
+.card__foot{margin-top:6px;gap:12px}
+.menu__head{margin-bottom:34px!important}
+@media (max-width:780px){
+  .menu__sec{margin-bottom:44px!important}
+  .menu__sec-head{margin-bottom:18px!important}
+  .menu__grid{gap:20px!important}
+  .hero__lede{margin-top:16px;line-height:1.7}
+  .hero__actions{margin-top:22px}
+}
