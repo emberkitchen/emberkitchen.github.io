@@ -4342,7 +4342,7 @@ function openDish(id){
  if(DS.card)closeDish();
  DS.card=card;DS.cur=it;DS.qty=1;
  var p=dsPanel(card);
- p.querySelector(".card__ocat").textContent=it.cat;
+ p.querySelector(".card__ocat").textContent=it.sec||it.cat;
  p.querySelector(".card__oname").textContent=it.name;
  p.querySelector(".card__odesc").textContent=it.desc;
  p.querySelector(".card__oprice").textContent=vr(it.price);

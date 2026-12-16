@@ -299,3 +299,4 @@ body.is-ready .hero__status{display:none}
 }
 @media (max-width:780px){.hero__copy>*{opacity:1!important;transform:none!important}}
 @media (max-width:780px){#scene{width:100%!important;height:min(44vh,360px)!important;position:relative!important;inset:auto!important}}
+.card__hint{font-size:9px!important;letter-spacing:.18em!important;opacity:.5!important;font-weight:400}
