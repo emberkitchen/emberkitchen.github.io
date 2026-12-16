@@ -4244,7 +4244,7 @@ var DMODEL={smash:"burger",doublesmash:"burger",chickenburger:"burger",mushroom:
 var MODELFILE={smash:"ember-smash-burger",margherita:"margherita-pizza",pepperoni:"pepperoni-pizza",fries_plain:"fries"};
 var heroVisW=1.2,heroVisH=0.9,heroCamY=0.95;
 function dsFile(it){return MODELFILE[it.id]||null}
-function heroFit(d){var mw=Math.max(d.x,d.z)||1,mh=d.y||1;return Math.min((heroVisW*(Kt?0.90:0.80))/mw,(heroVisH*(Kt?0.90:0.88))/mh)}
+function heroFit(d){var mw=Math.max(d.x,d.z)||1,mh=d.y||1;return Math.min((heroVisW*(Kt?1.28:0.80))/mw,(heroVisH*(Kt?1.28:0.88))/mh)}
 
 var DSEC=[["Food","food"],["Desserts","desserts"],["Drinks","drinks"]];
 function dsSlug(it){return it.slug||String(it.id).replace(/_/g,"-")}
