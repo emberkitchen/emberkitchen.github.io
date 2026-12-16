@@ -4243,11 +4243,11 @@ var DMODEL={smash:"burger",doublesmash:"burger",chickenburger:"burger",mushroom:
 var MODELFILE={smash:"ember-smash-burger",doublesmash:"ember-smash-burger",chickenburger:"ember-smash-burger",mushroom:"ember-smash-burger",
 margherita:"margherita-pizza",fourcheese:"margherita-pizza",veggie:"margherita-pizza",
 pepperoni:"pepperoni-pizza",bbqchicken:"pepperoni-pizza",truffle:"pepperoni-pizza",
-fries_plain:"fries",sweetpotato:"fries",mozzarella:"loaded-fries",onion:"loaded-fries",nachos:"loaded-fries",
+fries_plain:"fries",sweetpotato:"fries",
 brownie:"donut",basbousa:"cinnamon-bun",cheesecake:"cinnamon-bun",tiramisu:"cinnamon-bun",icecream:"glazed-doughnut",
 espresso:"cappuccino",flatwhite:"cappuccino",lattecoffee:"cappuccino",americano:"cappuccino",turkish:"cappuccino",mocha:"cappuccino",
 vanillashake:"milkshake",chocolateshake:"milkshake",lemonade:"cola",icedlatte:"coffee-cup",coldbrew:"coffee-cup",karkade:"strawberry-shake",sparkling:"soda-can",
-garlic:"margherita-pizza",halloumi:"loaded-fries",hotdog:"wings"};
+garlic:"margherita-pizza"};
 var heroVisW=1.2,heroVisH=0.9;
 function dsFile(it){return MODELFILE[it.id]||dsSlug(it)}
 function heroFit(d){var mw=Math.max(d.x,d.z)||1,mh=d.y||1;return Math.min((heroVisW*(Kt?0.94:0.56))/mw,(heroVisH*(Kt?0.80:0.80))/mh)}
@@ -4274,7 +4274,7 @@ function dsInit(){
  DS.r.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
  DS.r.toneMapping=da;DS.r.toneMappingExposure=1.05;DS.r.outputColorSpace=it;
  DS.sc=new ns;
- var pm=new xr(DS.r);DS.sc.environment=pm.fromScene(new tc,.04).texture;DS.sc.environmentIntensity=.55;
+ var pm=new xr(DS.r);DS.sc.environment=pm.fromScene(new tc,.04).texture;DS.sc.environmentIntensity=.85;
  DS.cam=new yt(30,1,.1,60);
  DS.sc.add(new ra(16771535,789e3,.5));
  var k1=new di(16773334,2.1);k1.position.set(2.4,4,3);DS.sc.add(k1);
