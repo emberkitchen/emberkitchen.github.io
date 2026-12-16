@@ -4244,7 +4244,7 @@ var DMODEL={smash:"burger",doublesmash:"burger",chickenburger:"burger",mushroom:
 var MODELFILE={smash:"ember-smash-burger",margherita:"margherita-pizza",pepperoni:"pepperoni-pizza",fries:"loaded-fries",wings:"buffalo-wings",latte:"cappuccino",shake:"strawberry-shake",cola:"cola",cinnamon:"cinnamon-bun",donut:"glazed-doughnut"};
 var heroVisW=1.2,heroVisH=0.9,heroCamY=0.95;
 function dsFile(it){return MODELFILE[it.id]||null}
-function heroFit(d){var mw=Math.max(d.x,d.z)||1,mh=d.y||1;if(!Kt)return Math.min((heroVisW*0.90)/mw,(heroVisH*0.90)/mh);var el=0.61,pw=mw,ph=mh*Math.cos(el)+mw*Math.sin(el),vW=heroVisW*1.22,vH=heroVisH*1.22,k=pw>=ph?(vW*1.00)/pw:(vH*0.92)/ph;return Math.min(k,Math.min((vW*2.1)/pw,(vH*1.12)/ph))}
+function heroFit(d){var mw=Math.max(d.x,d.z)||1,mh=d.y||1;if(!Kt)return Math.min((heroVisW*0.90)/mw,(heroVisH*0.90)/mh);var el=0.61,pw=mw,ph=mh*Math.cos(el)+mw*Math.sin(el),vW=heroVisW*1.22,vH=heroVisH*1.22,k=pw>=ph?(vW*1.00)/pw:(vH*1.08)/ph;return Math.min(k,Math.min((vW*2.1)/pw,(vH*1.12)/ph))}
 
 var DSEC=[["Food","food"],["Desserts","desserts"],["Drinks","drinks"]];
 function dsSlug(it){return it.slug||String(it.id).replace(/_/g,"-")}
