@@ -4331,7 +4331,7 @@ function openDish(id){
 function closeDish(){
  if(!DS.card)return;
  var p=DS.card.querySelector(".card__panel");
- if(p&&DS.cv&&DS.cv.parentNode===p.querySelector(".card__stage"))dsEl("ds-holder").appendChild(DS.cv);
+ if(p&&DS.cv&&DS.cv.parentNode===p.querySelector(".card__stage")){var hh=dsEl("ds-holder");if(!hh){hh=document.createElement("div");hh.id="ds-holder";hh.hidden=!0;document.body.appendChild(hh)}hh.appendChild(DS.cv)}
  DS.card.classList.remove("is-open");
  DS.card=null;DS.cur=null;
  dsStop();
