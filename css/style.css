@@ -283,3 +283,7 @@ body.is-ready .hero__status{display:none}
 body.is-ready .hero__status{display:none}
 .hero__copy{text-shadow:0 2px 22px rgba(0,0,0,.9),0 1px 3px rgba(0,0,0,.7)}
 .hero__lede,.eyebrow{text-shadow:0 2px 18px rgba(0,0,0,.95)}
+.hero__scrim{position:absolute;inset:0;pointer-events:none;z-index:1;background:linear-gradient(100deg,rgba(6,4,3,.94) 0%,rgba(6,4,3,.8) 34%,rgba(6,4,3,.25) 56%,rgba(6,4,3,0) 72%)}
+.hero__copy{position:relative;z-index:2}
+.hero__card,.hero__dock,.hero__3d{position:relative;z-index:3}
+@media (max-width:780px){.hero__scrim{background:linear-gradient(180deg,rgba(6,4,3,.55) 0%,rgba(6,4,3,.2) 40%,rgba(6,4,3,.9) 100%)}}
