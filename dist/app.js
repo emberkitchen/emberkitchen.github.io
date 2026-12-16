@@ -4298,7 +4298,7 @@ function dsShow3D(it,p){
   var box=new Ht().setFromObject(g),c=box.getCenter(new P()),sz=box.getSize(new P());
   var asp=(DS.cv.clientWidth||520)/(DS.cv.clientHeight||320);
   var need=Math.max(sz.y,Math.max(sz.x,sz.z)/asp);
-  var d=(need/2)/Math.tan(Math.PI*30/360)*1.88;
+  var d=(need/2)/Math.tan(Math.PI*30/360)*1.15;
   var el=0.66;DS.cam.position.set(c.x,c.y+d*Math.sin(el),c.z+d*Math.cos(el));DS.cam.lookAt(c.x,c.y,c.z);
   dsResize();dsStop();dsFrame();DS.cv.style.opacity="1";_ph.style.opacity="0";p.querySelector(".card__hint").style.display="block";setTimeout(function(){if(DS.cur&&DS.cur.id===it.id)_ph.hidden=!0},460);
  }).catch(function(){dsPhoto(it,p)});
