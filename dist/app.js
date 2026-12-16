@@ -4285,7 +4285,7 @@ function dsResize(){
 function dsFrame(){DS.raf=requestAnimationFrame(dsFrame);if(!DS.r||!DS.grp)return;DS.grp.rotation.y=DS.rot+performance.now()*.0001;DS.r.render(DS.sc,DS.cam)}
 function dsStop(){if(DS.raf)cancelAnimationFrame(DS.raf);DS.raf=0}
 function dsPhoto(it,p){var im=p.querySelector(".card__photo");im.src=it.photo;im.hidden=!1;im.style.opacity="1";im.style.position="absolute";im.style.inset="0";im.style.zIndex="2";im.style.width="100%";im.style.height="100%";im.style.objectFit="cover";im.style.borderRadius="14px";var cv=p.querySelector("canvas");if(cv)cv.style.display="none";p.querySelector(".card__hint").style.display="none";dsStop()}
-var CARD_FIT={smash:.82,fries:.75,latte:.82,shake:.81,cinnamon:.71,donut:.92,cola:.93};
+var CARD_FIT={smash:.82,fries:.84,latte:.82,shake:.81,cinnamon:.83,donut:.92,cola:.95};
 function dsShow3D(it,p){
  var _ph=p.querySelector(".card__photo");_ph.src=it.photo;_ph.hidden=!1;_ph.style.opacity="1";_ph.style.transition="opacity .4s ease";_ph.style.width="100%";_ph.style.height="100%";_ph.style.objectFit="cover";_ph.style.borderRadius="14px";_ph.style.position="absolute";_ph.style.inset="0";_ph.style.zIndex="2";p.querySelector(".card__hint").style.display="none";
  dsInit();
