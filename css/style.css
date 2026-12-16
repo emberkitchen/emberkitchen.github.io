@@ -297,3 +297,4 @@ body.is-ready .hero__status{display:none}
   .hero__dock{order:6;position:relative;bottom:auto;left:auto;right:auto;margin:18px 0 0;width:100%}
   .hero__3d{display:none}
 }
+@media (max-width:780px){.hero__copy>*{opacity:1!important;transform:none!important}}
