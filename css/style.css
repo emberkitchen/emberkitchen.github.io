@@ -333,3 +333,8 @@ body:not(.is-ready) .hero__status{display:block!important;text-align:center;lett
   .hero__lede{margin-top:16px;line-height:1.7}
   .hero__actions{margin-top:22px}
 }
+
+/* dish with no 3D model: keep the 2D photo on the stage, no empty canvas, no drag hint */
+body.is-photo .hero__poster{opacity:1}
+body.is-photo #scene{opacity:0}
+body.is-photo .hero__card-hint,body.is-photo .hero__3d{display:none}
