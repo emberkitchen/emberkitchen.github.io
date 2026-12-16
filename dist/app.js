@@ -4285,6 +4285,7 @@ function dsResize(){
 function dsFrame(){DS.raf=requestAnimationFrame(dsFrame);if(!DS.r||!DS.grp)return;DS.grp.rotation.y=DS.rot+performance.now()*.0001;DS.r.render(DS.sc,DS.cam)}
 function dsStop(){if(DS.raf)cancelAnimationFrame(DS.raf);DS.raf=0}
 function dsPhoto(it,p){var im=p.querySelector(".card__photo");im.src=it.photo;im.hidden=!1;im.style.opacity="1";im.style.position="absolute";im.style.inset="0";im.style.zIndex="2";im.style.width="100%";im.style.height="100%";im.style.objectFit="cover";im.style.borderRadius="14px";var cv=p.querySelector("canvas");if(cv)cv.style.display="none";p.querySelector(".card__hint").style.display="none";dsStop()}
+var CARD_FIT={smash:.82,fries:.75,latte:.82,shake:.81,cinnamon:.71,donut:.92,cola:.93};
 function dsShow3D(it,p){
  var _ph=p.querySelector(".card__photo");_ph.src=it.photo;_ph.hidden=!1;_ph.style.opacity="1";_ph.style.transition="opacity .4s ease";_ph.style.width="100%";_ph.style.height="100%";_ph.style.objectFit="cover";_ph.style.borderRadius="14px";_ph.style.position="absolute";_ph.style.inset="0";_ph.style.zIndex="2";p.querySelector(".card__hint").style.display="none";
  dsInit();
@@ -4301,9 +4302,8 @@ function dsShow3D(it,p){
   var dm=g.userData&&g.userData.dims?g.userData.dims:sz;
   var rr=Math.max(dm.x,dm.z)/2,hh=dm.y/2;
   var extW=2*rr,extH=2*(hh*Math.cos(el)+rr*Math.sin(el));
-  var d=Math.max((extW/2)/(hv*asp),(extH/2)/hv)*1.05;
+  var d=Math.max((extW/2)/(hv*asp),(extH/2)/hv)*1.05*(CARD_FIT[it.id]||1);
   DS.cam.position.set(c.x,c.y+d*Math.sin(el),c.z+d*Math.cos(el));DS.cam.lookAt(c.x,c.y,c.z);
-  try{(window.__fitlog=window.__fitlog||[]).push({id:it.id,sz:[+sz.x.toFixed(3),+sz.y.toFixed(3),+sz.z.toFixed(3)],dm:[+dm.x.toFixed(3),+dm.y.toFixed(3),+dm.z.toFixed(3)],asp:+asp.toFixed(2),d:+d.toFixed(2),cw:DS.cv.clientWidth,ch:DS.cv.clientHeight,rot:+DS.grp.rotation.y.toFixed(2)})}catch(e){}
   dsResize();dsStop();dsFrame();DS.cv.style.opacity="1";_ph.style.opacity="0";p.querySelector(".card__hint").style.display="block";setTimeout(function(){if(DS.cur&&DS.cur.id===it.id)_ph.hidden=!0},460);
  }).catch(function(){dsPhoto(it,p)});
 }
