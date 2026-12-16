@@ -4252,7 +4252,7 @@ function dsTry(url){return hx().loadAsync(url).then(function(g){return g.scene})
 function dsSrc(it){
  var g=dsFile(it);
  if(!g)return Promise.reject(new Error("no-model"));
- return dsTry("models/"+g+".glb").catch(function(){return Promise.reject(new Error("no-file"))});
+ return dsTry("models/"+g+"-lod2.glb").catch(function(){return dsTry("models/"+g+".glb")}).catch(function(){return Promise.reject(new Error("no-file"))});
 }
 function dsCanvas(){
  if(DS.cv)return DS.cv;
