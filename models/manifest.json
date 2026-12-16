@@ -1,0 +1,355 @@
+{
+  "generated": "2026-12-16",
+  "source": "SketchUp 3D Warehouse (public glb derivative)",
+  "format": "glb (binary glTF 2.0, textures embedded)",
+  "units_note": "Model units are not normalized: bounding boxes vary from ~0.04 m to ~17 units. Normalize/scale per item in the viewer (fit to bounding box).",
+  "license_note": "Each model is a public 3D Warehouse model used under the 3D Warehouse Terms of Use + General Model License (https://3dwarehouse.sketchup.com/tou). No per-model copyright/license field was set by the uploader. Attribution: creator name + model page link below. Verify the General Model License's authorized-uses list before serving the files on a public site.",
+  "items": [
+    {
+      "slug": "loaded-fries",
+      "dish": "Loaded Fries",
+      "file": "loaded-fries.glb",
+      "format": "glb",
+      "bytes": 1776752,
+      "size_mb": 1.78,
+      "triangles": 20095,
+      "model_title": "fries",
+      "creator": "Cindy Y.",
+      "source_url": "https://3dwarehouse.sketchup.com/model/869572fb-e094-44b8-8b58-2884010d9d8e/fries",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"fries\" by Cindy Y., 3D Warehouse",
+      "bbox_extents": [
+        0.452,
+        0.128,
+        0.304
+      ],
+      "caveat": "Closest available model (plate of fries); no true 'loaded fries' model found."
+    },
+    {
+      "slug": "buffalo-wings",
+      "dish": "Buffalo Wings",
+      "file": "buffalo-wings.glb",
+      "format": "glb",
+      "bytes": 1390288,
+      "size_mb": 1.39,
+      "triangles": 4582,
+      "model_title": "Dinnerplate_Chicken_Platter",
+      "creator": "Mr. Hook",
+      "source_url": "https://3dwarehouse.sketchup.com/model/ed9d0a49-d46f-44b1-b586-61d28abc9c80",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Dinnerplate_Chicken_Platter\" by Mr. Hook, 3D Warehouse",
+      "bbox_extents": [
+        0.267,
+        0.042,
+        0.267
+      ],
+      "caveat": "Plate of chicken pieces with fork, not a classic wings basket."
+    },
+    {
+      "slug": "ember-smash-burger",
+      "dish": "Ember Smash (burger)",
+      "file": "ember-smash-burger.glb",
+      "format": "glb",
+      "bytes": 364628,
+      "size_mb": 0.36,
+      "triangles": 3300,
+      "model_title": "Bacon Cheese Burger",
+      "creator": "Paul W.",
+      "source_url": "https://3dwarehouse.sketchup.com/model/89b8d4de-4043-4223-a441-4a5198fb7c3f",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Bacon Cheese Burger\" by Paul W., 3D Warehouse",
+      "bbox_extents": [
+        0.138,
+        0.125,
+        0.15
+      ]
+    },
+    {
+      "slug": "margherita-pizza",
+      "dish": "Margherita Pizza",
+      "file": "margherita-pizza.glb",
+      "format": "glb",
+      "bytes": 1607556,
+      "size_mb": 1.61,
+      "triangles": 19381,
+      "model_title": "PIZZA",
+      "creator": "turgut G.",
+      "source_url": "https://3dwarehouse.sketchup.com/model/84b665b5-9ad5-45f9-bafb-c4e03133c469/PIZZA",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"PIZZA\" by turgut G., 3D Warehouse",
+      "bbox_extents": [
+        4.129,
+        1.881,
+        3.791
+      ]
+    },
+    {
+      "slug": "pepperoni-pizza",
+      "dish": "Pepperoni Pizza",
+      "file": "pepperoni-pizza.glb",
+      "format": "glb",
+      "bytes": 215224,
+      "size_mb": 0.22,
+      "triangles": 2938,
+      "model_title": "Pepperoni Pizza",
+      "creator": "PETER I.",
+      "source_url": "https://3dwarehouse.sketchup.com/model/u245c1da7-6576-4c06-84eb-b916304bcd75",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Pepperoni Pizza\" by PETER I., 3D Warehouse",
+      "bbox_extents": [
+        0.975,
+        0.051,
+        0.975
+      ]
+    },
+    {
+      "slug": "butter-croissant",
+      "dish": "Butter Croissant",
+      "file": "butter-croissant.glb",
+      "format": "glb",
+      "bytes": 1351592,
+      "size_mb": 1.35,
+      "triangles": 15938,
+      "model_title": "Croissant",
+      "creator": "Jean C.",
+      "source_url": "https://3dwarehouse.sketchup.com/model/2cc75da5-bb4d-4111-8563-1694af060b23",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Croissant\" by Jean C., 3D Warehouse",
+      "bbox_extents": [
+        0.295,
+        0.128,
+        0.27
+      ]
+    },
+    {
+      "slug": "cinnamon-bun",
+      "dish": "Cinnamon Bun",
+      "file": "cinnamon-bun.glb",
+      "format": "glb",
+      "bytes": 347372,
+      "size_mb": 0.35,
+      "triangles": 2722,
+      "model_title": "IKEA Cinnamon Roll",
+      "creator": "Ana Navarro Est\u00e9vez",
+      "source_url": "https://3dwarehouse.sketchup.com/model/e25c40db-42e2-4c31-be1d-ed59c30bd0cb/IKEA-Cinnamon-Roll?hl=tr",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"IKEA Cinnamon Roll\" by Ana Navarro Est\u00e9vez, 3D Warehouse",
+      "bbox_extents": [
+        0.112,
+        0.089,
+        0.107
+      ],
+      "edit": "Removed a small Swedish-flag node that came with the original model."
+    },
+    {
+      "slug": "glazed-doughnut",
+      "dish": "Glazed Doughnut",
+      "file": "glazed-doughnut.glb",
+      "format": "glb",
+      "bytes": 164584,
+      "size_mb": 0.16,
+      "triangles": 2304,
+      "model_title": "Smooth And Bumpy Simple Glazed Doughnuts",
+      "creator": "CJ55_19",
+      "source_url": "https://3dwarehouse.sketchup.com/model/bd1dfdb0b86084e23c710bcde5353e8d",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Smooth And Bumpy Simple Glazed Doughnuts\" by CJ55_19, 3D Warehouse",
+      "bbox_extents": [
+        17.451,
+        8.434,
+        3.216
+      ]
+    },
+    {
+      "slug": "cappuccino",
+      "dish": "Cappuccino",
+      "file": "cappuccino.glb",
+      "format": "glb",
+      "bytes": 494304,
+      "size_mb": 0.49,
+      "triangles": 5003,
+      "model_title": "Cup of Cappuccino",
+      "creator": "Mila Chrobok",
+      "source_url": "https://3dwarehouse.sketchup.com/model/eaeb54c3-9e8b-4feb-a1f0-585192667177/Cup-of-Cappuccino",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Cup of Cappuccino\" by Mila Chrobok, 3D Warehouse",
+      "bbox_extents": [
+        0.23,
+        0.131,
+        0.231
+      ]
+    },
+    {
+      "slug": "strawberry-shake",
+      "dish": "Strawberry Shake",
+      "file": "strawberry-shake.glb",
+      "format": "glb",
+      "bytes": 329364,
+      "size_mb": 0.33,
+      "triangles": 2698,
+      "model_title": "Milk Shake",
+      "creator": "Cronoz-artes",
+      "source_url": "https://3dwarehouse.sketchup.com/model/f82989c9-3abf-4962-a778-8871687b9d6a",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Milk Shake\" by Cronoz-artes, 3D Warehouse",
+      "bbox_extents": [
+        0.113,
+        0.192,
+        0.088
+      ]
+    },
+    {
+      "slug": "cola",
+      "dish": "Cola",
+      "file": "cola.glb",
+      "format": "glb",
+      "bytes": 179688,
+      "size_mb": 0.18,
+      "triangles": 2469,
+      "model_title": "Generic Soda Can",
+      "creator": "Olay",
+      "source_url": "https://3dwarehouse.sketchup.com/model/df36e12217f261eed30ee978cddaf0d8/Generic-Soda-Can",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Generic Soda Can\" by Olay, 3D Warehouse",
+      "bbox_extents": [
+        1.998,
+        3.991,
+        1.998
+      ]
+    },
+    {
+      "slug": "fries",
+      "dish": "extra: plain fries",
+      "file": "fries.glb",
+      "format": "glb",
+      "bytes": 116512,
+      "size_mb": 0.12,
+      "triangles": 371,
+      "model_title": "pommes frites",
+      "creator": "Modelfundgrube",
+      "source_url": "https://3dwarehouse.sketchup.com/model/99e88d78-a607-465f-b978-1f437bdc381c",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"pommes frites\" by Modelfundgrube, 3D Warehouse",
+      "bbox_extents": [
+        0.154,
+        0.187,
+        0.099
+      ]
+    },
+    {
+      "slug": "wings",
+      "dish": "extra: chicken wings",
+      "file": "wings.glb",
+      "format": "glb",
+      "bytes": 201164,
+      "size_mb": 0.2,
+      "triangles": 2380,
+      "model_title": "Chicken wings",
+      "creator": "Star",
+      "source_url": "https://3dwarehouse.sketchup.com/model/72b41dcd-831c-47e4-96a6-f9aaf2289d60",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Chicken wings\" by Star, 3D Warehouse",
+      "bbox_extents": [
+        0.229,
+        0.062,
+        0.229
+      ],
+      "caveat": "Model is 'Chicken & Waffles' (wing on a waffle plate)."
+    },
+    {
+      "slug": "coffee-cup",
+      "dish": "extra: paper coffee cup",
+      "file": "coffee-cup.glb",
+      "format": "glb",
+      "bytes": 3456864,
+      "size_mb": 3.46,
+      "triangles": 26916,
+      "model_title": "Coffee Cup Paper",
+      "creator": "Kai",
+      "source_url": "https://3dwarehouse.sketchup.com/model/a2e7e145-7967-4219-9c8e-8539197c9612/Coffee-Cup-Paper",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Coffee Cup Paper\" by Kai, 3D Warehouse",
+      "bbox_extents": [
+        0.1,
+        0.162,
+        0.1
+      ]
+    },
+    {
+      "slug": "milkshake",
+      "dish": "extra: milkshake",
+      "file": "milkshake.glb",
+      "format": "glb",
+      "bytes": 1134808,
+      "size_mb": 1.13,
+      "triangles": 7786,
+      "model_title": "Drink 12",
+      "creator": "Shanjida T.",
+      "source_url": "https://3dwarehouse.sketchup.com/model/32efa676-c73a-4381-a80c-789c4128cdf8/Drink-12",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Drink 12\" by Shanjida T., 3D Warehouse",
+      "bbox_extents": [
+        0.077,
+        0.145,
+        0.075
+      ]
+    },
+    {
+      "slug": "soda-can",
+      "dish": "extra: soda can",
+      "file": "soda-can.glb",
+      "format": "glb",
+      "bytes": 154236,
+      "size_mb": 0.15,
+      "triangles": 2592,
+      "model_title": "Red Soda Can",
+      "creator": "WilliamCallahan\u00ae",
+      "source_url": "https://3dwarehouse.sketchup.com/model/637006720b7886e0c7a50f701fe65efe",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Red Soda Can\" by WilliamCallahan\u00ae, 3D Warehouse",
+      "bbox_extents": [
+        0.038,
+        0.064,
+        0.038
+      ]
+    },
+    {
+      "slug": "donut",
+      "dish": "extra: chocolate donut",
+      "file": "donut.glb",
+      "format": "glb",
+      "bytes": 185100,
+      "size_mb": 0.19,
+      "triangles": 2662,
+      "model_title": "Simple Chocolate Doughnut with rainbow sprinkles",
+      "creator": "Gloria W.",
+      "source_url": "https://3dwarehouse.sketchup.com/model/b31a2aab-6c6f-4222-ab98-f8fb8a20409a/Simple-Chocolate-Doughnut-with-rainbow-sprinkles",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Simple Chocolate Doughnut with rainbow sprinkles\" by Gloria W., 3D Warehouse",
+      "bbox_extents": [
+        0.851,
+        0.295,
+        0.851
+      ]
+    },
+    {
+      "slug": "croissant",
+      "dish": "extra: croissant pile",
+      "file": "croissant.glb",
+      "format": "glb",
+      "bytes": 37000,
+      "size_mb": 0.04,
+      "triangles": 2600,
+      "model_title": "Croissants",
+      "creator": "Render Library",
+      "source_url": "https://3dwarehouse.sketchup.com/model/e6648fa9-9641-4787-b9af-fa978e096d9f",
+      "license": "3D Warehouse General Model License (see license_note)",
+      "attribution": "\"Croissants\" by Render Library, 3D Warehouse",
+      "bbox_extents": [
+        0.193,
+        0.11,
+        0.188
+      ]
+    }
+  ]
+}

@@ -277,3 +277,6 @@ body.is-ready .hero__status{display:none}
 
 @keyframes emberPulse{0%{opacity:.72}100%{opacity:1}}
 @media (prefers-reduced-motion:reduce){.menu::before{animation:none}}
+
+/* hero: name only under the item */
+.hero__card-foot{display:none!important}
