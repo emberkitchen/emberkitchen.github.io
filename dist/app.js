@@ -4257,6 +4257,7 @@ function dsSlug(it){return it.slug||String(it.id).replace(/_/g,"-")}
 function dsTry(url){return hx().loadAsync(url).then(function(g){return g.scene})}
 function dsSrc(it){
  var g=dsFile(it);
+ if(g==="loaded-fries"||g==="buffalo-wings")return Promise.reject(new Error("weak-model"));
  return dsTry("models/"+g+".glb").catch(function(){return dsTry("models/"+g+".gltf")}).catch(function(){
   var m=DMODEL[it.id];
   if(!m)throw new Error("no model for "+it.id);
