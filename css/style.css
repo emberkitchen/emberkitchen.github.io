@@ -300,3 +300,9 @@ body.is-ready .hero__status{display:none}
 @media (max-width:780px){.hero__copy>*{opacity:1!important;transform:none!important}}
 @media (max-width:780px){#scene{width:100%!important;height:min(44vh,360px)!important;position:relative!important;inset:auto!important}}
 .card__hint{font-size:9px!important;letter-spacing:.18em!important;opacity:.5!important;font-weight:400}
+@media (max-width:780px){
+  .hero__copy>*{position:relative!important;z-index:2!important}
+  .hero__actions{position:relative!important;z-index:2!important}
+  .hero__glow{z-index:0}
+  .hero__dock{z-index:3!important}
+}
