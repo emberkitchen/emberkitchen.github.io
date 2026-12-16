@@ -4250,7 +4250,7 @@ vanillashake:"milkshake",chocolateshake:"milkshake",lemonade:"cola",icedlatte:"c
 garlic:"margherita-pizza",halloumi:"loaded-fries",hotdog:"wings"};
 var heroVisW=1.2,heroVisH=0.9;
 function dsFile(it){return MODELFILE[it.id]||dsSlug(it)}
-function heroFit(d){var mw=Math.max(d.x,d.z)||1,mh=d.y||1;return Math.min((heroVisW*(Kt?1.36:1.06))/mw,(heroVisH*(Kt?0.95:1.0))/mh)}
+function heroFit(d){var mw=Math.max(d.x,d.z)||1,mh=d.y||1;return Math.min((heroVisW*(Kt?1.0:0.78))/mw,(heroVisH*(Kt?0.78:0.72))/mh)}
 
 var DSEC=[["Starters","starters"],["Mains","mains"],["Sides","sides"],["Desserts","desserts"],["Coffee","coffee"],["Cold Drinks","cold-drinks"]];
 function dsSlug(it){return it.slug||String(it.id).replace(/_/g,"-")}
